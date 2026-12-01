@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Sample videos
+sample_videos/
+*.mp4
+*.mov
+*.avi
+
+# Model weights (large files)
+models/*.keras
+models/*.pt
+models/*.pth
+models/*.h5
+
+# Environment secrets
+.env
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
